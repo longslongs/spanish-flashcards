@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "node --test tests/",
-    "words": "node data-src/build.mjs"
+    "words": "node data-src/build.mjs",
+    "vault": "node scripts/export-vault.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
