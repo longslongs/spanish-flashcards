@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { quizQueue, quizTotal, stats, todaySet } from '../core/plan.js'
+import { practiceQueue, quizQueue, quizTotal, stats, studyLog, todaySet } from '../core/plan.js'
 import { normalize } from '../core/store.js'
 import { validRepo } from '../core/sync.js'
 import { POS_KO, conjRows, formRows, front, themeName } from '../core/words.js'
@@ -92,7 +92,10 @@ export function Home({ data, byId, progress, go, syncState }) {
           className={set.quizDone ? ghost : set.previewed ? primary : ghost}
           onClick={() => go('quiz')}
         >
-          {set.quizDone ? '✓ 퀴즈 끝' : `2. 퀴즈${set.review ? ` (${total - left}/${total})` : ''}`}
+          {set.quizDone ? `✓ 퀴즈 끝 · 한 번 더 풀기${set.rounds?.length ? ` (${set.rounds.length}회 더 함)` : ''}` : `2. 퀴즈${set.review ? ` (${total - left}/${total})` : ''}`}
+        </button>
+        <button className={ghost} onClick={() => go('log')}>
+          📅 공부 기록
         </button>
       </div>
 
@@ -159,7 +162,7 @@ export function Preview({ byId, progress, go, onDone }) {
   )
 }
 
-export function Quiz({ data, byId, progress, go, onStart, onGrade }) {
+export function Quiz({ data, byId, progress, go, onStart, onGrade, onPractice, onPracticeGrade }) {
   const set = todaySet(progress)
   const [open, setOpen] = useState(false)
   const started = useRef(false)
@@ -170,7 +173,8 @@ export function Quiz({ data, byId, progress, go, onStart, onGrade }) {
     }
   }, [set.review, onStart])
 
-  const queue = quizQueue(progress)
+  const practicing = !!set.practice
+  const queue = practicing ? practiceQueue(progress) : quizQueue(progress)
   const total = quizTotal(progress)
   const id = queue[0]
   const item = id ? byId.get(id) : null
@@ -190,8 +194,16 @@ export function Quiz({ data, byId, progress, go, onStart, onGrade }) {
             알아요 {know} · 몰라요 {results.length - know}
           </p>
           <p className="mt-1 text-sm text-stone-500">몰라요 카드는 내일 다시 나와요.</p>
+          {set.rounds?.length > 0 && (
+            <p className="mt-3 text-sm text-stone-600">
+              한 번 더: {set.rounds.map((r, i) => `${i + 1}회 ${r.know}/${r.total}`).join(' · ')}
+            </p>
+          )}
         </section>
-        <div className="mx-4 mt-4 grid">
+        <div className="mx-4 mt-4 grid gap-3">
+          <button className={primary} onClick={onPractice}>
+            한 번 더 풀기
+          </button>
           <button className={ghost} onClick={() => go('home')}>
             처음으로
           </button>
@@ -201,12 +213,14 @@ export function Quiz({ data, byId, progress, go, onStart, onGrade }) {
   }
 
   const isReview = (set.review ?? []).includes(id)
-  const label = isReview ? '복습' : item.kind === 'sentence' ? '문장' : `단어 · ${themeName(data, item.theme)}`
+  const kind = isReview ? '복습' : item.kind === 'sentence' ? '문장' : `단어 · ${themeName(data, item.theme)}`
+  const label = practicing ? `한 번 더 ${(set.rounds?.length ?? 0) + 1}회차 · ${kind}` : kind
   const text = front(item)
 
   const answer = (g) => {
     setOpen(false)
-    onGrade(id, g)
+    if (practicing) onPracticeGrade(id, g)
+    else onGrade(id, g)
   }
 
   return (
@@ -240,6 +254,70 @@ export function Quiz({ data, byId, progress, go, onStart, onGrade }) {
           알아요
         </button>
       </div>
+    </div>
+  )
+}
+
+export function StudyLog({ progress, go }) {
+  const rows = studyLog(progress)
+  const byDate = new Map(rows.map((r) => [r.date, r]))
+  const [month, setMonth] = useState(() => todaySet(progress).date.slice(0, 7))
+  const [y, m] = month.split('-').map(Number)
+  const first = new Date(y, m - 1, 1).getDay()
+  const days = new Date(y, m, 0).getDate()
+  const cells = [...Array(first).fill(null), ...Array.from({ length: days }, (_, i) => i + 1)]
+  const key = (d) => `${month}-${String(d).padStart(2, '0')}`
+  const shift = (n) => {
+    const d = new Date(y, m - 1 + n, 1)
+    setMonth(`${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`)
+  }
+  const doneDays = rows.filter((r) => r.done).length
+
+  return (
+    <div>
+      <Header title="공부 기록" go={go} />
+      <section className="mx-4 rounded-2xl bg-white p-4 shadow-sm">
+        <div className="flex items-center justify-between">
+          <button className="px-3 py-1 text-xl text-stone-500" onClick={() => shift(-1)} aria-label="이전 달">‹</button>
+          <p className="font-semibold">{y}년 {m}월</p>
+          <button className="px-3 py-1 text-xl text-stone-500" onClick={() => shift(1)} aria-label="다음 달">›</button>
+        </div>
+        <div className="mt-2 grid grid-cols-7 text-center text-xs text-stone-400">
+          {'일월화수목금토'.split('').map((d) => <span key={d}>{d}</span>)}
+        </div>
+        <div className="mt-1 grid grid-cols-7 gap-1 text-center">
+          {cells.map((d, i) => {
+            const r = d && byDate.get(key(d))
+            return (
+              <div
+                key={i}
+                className={`flex h-9 items-center justify-center rounded-lg text-sm ${
+                  r?.done ? 'bg-orange-600 font-semibold text-white' : r ? 'bg-orange-100 text-orange-900' : 'text-stone-600'
+                }`}
+              >
+                {d ?? ''}
+              </div>
+            )
+          })}
+        </div>
+        <p className="mt-3 text-center text-xs text-stone-500">진한 칸: 퀴즈를 끝낸 날 · 연한 칸: 하다 만 날 · 공부한 날 {doneDays}일</p>
+      </section>
+
+      <ul className="mx-4 mt-4 divide-y divide-stone-100 rounded-2xl bg-white shadow-sm">
+        {rows.length === 0 && <li className="px-4 py-4 text-stone-500">아직 기록이 없어요.</li>}
+        {rows.map((r) => (
+          <li key={r.date} className="px-4 py-3">
+            <p className="font-semibold">
+              {dateLabel(r.date)} {r.done ? '✓' : '(하다 만 날)'}
+              {r.days > 1 && <span className="ml-1 text-xs font-normal text-orange-800">{r.days}일치 합침</span>}
+            </p>
+            <p className="text-sm text-stone-600">
+              단어 {r.words} · 문장 {r.sentences}{r.review ? ` · 복습 ${r.review}` : ''} — 알아요 {r.know} · 몰라요 {r.dontknow}
+              {r.rounds ? ` · 한 번 더 ${r.rounds}회` : ''}
+            </p>
+          </li>
+        ))}
+      </ul>
     </div>
   )
 }

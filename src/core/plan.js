@@ -8,7 +8,7 @@
 import { daysBetween, today } from './day.js'
 import { gradeCard, reviewIds } from './srs.js'
 
-export const WORDS_PER_DAY = 10
+export const WORDS_PER_DAY = 20 // 2026-12-06 Claire 결정 (처음엔 10)
 export const SENTENCES_PER_DAY = 5
 export const MAX_MERGED_DAYS = 7 // 오래 쉬었을 때 한 번에 합치는 날 수의 상한
 
@@ -44,7 +44,7 @@ function pickSentences(data, taken, themes, count) {
 export function ensureTodaySet(progress, data, now = new Date()) {
   const t = today(now)
   const last = progress.sets.at(-1)
-  if (last && last.date === t) return progress
+  if (last && last.date === t) return topUp(progress, data)
 
   let sets = progress.sets
   let carryWords = []
@@ -81,6 +81,17 @@ export function ensureTodaySet(progress, data, now = new Date()) {
     quizDone: false,
   }
   return { ...progress, sets: [...sets, set] }
+}
+
+// 하루 단어 수를 늘렸을 때 오늘 묶음을 새 분량까지 채운다. 새 카드가 들어가면 퀴즈를 다시 열어 둔다.
+function topUp(progress, data) {
+  const set = progress.sets.at(-1)
+  const need = (set.days ?? 1) * WORDS_PER_DAY - set.words.length
+  if (need <= 0) return progress
+  const taken = assignedIds(progress.sets)
+  const more = orderedWords(data).filter((w) => !taken.has(w.id)).slice(0, need).map((w) => w.id)
+  if (!more.length) return progress
+  return replaceLast(progress, { ...set, words: [...set.words, ...more], quizDone: false })
 }
 
 export function todaySet(progress) {
@@ -121,6 +132,50 @@ export function grade(progress, id, g, now = new Date()) {
   const doneAll = [...set.words, ...set.sentences, ...(set.review ?? [])].every((x) => x in graded)
   next.quizDone = doneAll
   return { ...replaceLast(progress, next), cards }
+}
+
+// 한 번 더 풀기: 오늘 카드(오늘 묶음 + 복습)를 다시 푼다. 연습이라 복습 일정(cards)은 바꾸지 않는다.
+export function startPractice(progress) {
+  const set = todaySet(progress)
+  return replaceLast(progress, { ...set, practice: { graded: {} } })
+}
+
+export function practiceQueue(progress) {
+  const set = todaySet(progress)
+  if (!set.practice) return []
+  return [...set.words, ...set.sentences, ...(set.review ?? [])].filter((id) => !(id in set.practice.graded))
+}
+
+export function gradePractice(progress, id, g) {
+  const set = todaySet(progress)
+  const graded = { ...set.practice.graded, [id]: g }
+  const all = [...set.words, ...set.sentences, ...(set.review ?? [])]
+  if (all.every((x) => x in graded)) {
+    const rounds = [...(set.rounds ?? []), { know: Object.values(graded).filter((x) => x === 'know').length, total: all.length }]
+    return replaceLast(progress, { ...set, practice: null, rounds })
+  }
+  return replaceLast(progress, { ...set, practice: { graded } })
+}
+
+// 공부 기록: 묶음마다 한 줄. 최신이 위.
+export function studyLog(progress) {
+  return progress.sets
+    .map((s) => {
+      const g = Object.values(s.graded ?? {})
+      return {
+        date: s.date,
+        days: s.days ?? 1,
+        words: s.words.length,
+        sentences: s.sentences.length,
+        review: (s.review ?? []).length,
+        know: g.filter((x) => x === 'know').length,
+        dontknow: g.filter((x) => x === 'dontknow').length,
+        done: !!s.quizDone,
+        rounds: (s.rounds ?? []).length,
+      }
+    })
+    .filter((r) => r.know + r.dontknow > 0)
+    .reverse()
 }
 
 function replaceLast(progress, set) {

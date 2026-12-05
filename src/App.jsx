@@ -1,9 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { ensureTodaySet, grade, markPreviewed, startQuiz } from './core/plan.js'
+import { ensureTodaySet, grade, gradePractice, markPreviewed, startPractice, startQuiz } from './core/plan.js'
 import { loadProgress, loadSyncConfig, replaceProgress, saveProgress, saveSyncConfig } from './core/store.js'
 import { syncOnce } from './core/sync.js'
 import { indexData } from './core/words.js'
-import { Home, Preview, Quiz, Settings } from './ui/views.jsx'
+import { Home, Preview, Quiz, Settings, StudyLog } from './ui/views.jsx'
 
 const SYNC_DELAY_MS = 2000
 
@@ -121,8 +121,11 @@ export default function App() {
           {...common}
           onStart={() => commit((p) => startQuiz(p, data))}
           onGrade={(id, g) => commit((p) => grade(p, id, g))}
+          onPractice={() => commit((p) => startPractice(p))}
+          onPracticeGrade={(id, g) => commit((p) => gradePractice(p, id, g))}
         />
       )}
+      {view === 'log' && <StudyLog {...common} />}
       {view === 'settings' && (
         <Settings
           {...common}
