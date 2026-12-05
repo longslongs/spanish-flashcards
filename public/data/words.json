@@ -1,0 +1,1078 @@
+{
+  "version": 1,
+  "updated": "2026-12-05",
+  "themes": [
+    {
+      "id": "cutlery",
+      "ko": "식기"
+    },
+    {
+      "id": "colors",
+      "ko": "색깔"
+    },
+    {
+      "id": "family",
+      "ko": "가족"
+    },
+    {
+      "id": "numbers",
+      "ko": "숫자"
+    },
+    {
+      "id": "verbs",
+      "ko": "기본 동사"
+    }
+  ],
+  "words": [
+    {
+      "id": "w-tenedor",
+      "es": "tenedor",
+      "ko": "포크",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "ms": "el tenedor",
+        "mp": "los tenedores"
+      }
+    },
+    {
+      "id": "w-cuchillo",
+      "es": "cuchillo",
+      "ko": "칼, 나이프",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "ms": "el cuchillo",
+        "mp": "los cuchillos"
+      }
+    },
+    {
+      "id": "w-cuchara",
+      "es": "cuchara",
+      "ko": "숟가락",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "fs": "la cuchara",
+        "fp": "las cucharas"
+      }
+    },
+    {
+      "id": "w-plato",
+      "es": "plato",
+      "ko": "접시",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "ms": "el plato",
+        "mp": "los platos"
+      }
+    },
+    {
+      "id": "w-vaso",
+      "es": "vaso",
+      "ko": "유리컵",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "ms": "el vaso",
+        "mp": "los vasos"
+      }
+    },
+    {
+      "id": "w-taza",
+      "es": "taza",
+      "ko": "찻잔, 머그",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "fs": "la taza",
+        "fp": "las tazas"
+      }
+    },
+    {
+      "id": "w-servilleta",
+      "es": "servilleta",
+      "ko": "냅킨",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "fs": "la servilleta",
+        "fp": "las servilletas"
+      }
+    },
+    {
+      "id": "w-mesa",
+      "es": "mesa",
+      "ko": "식탁, 탁자",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "fs": "la mesa",
+        "fp": "las mesas"
+      }
+    },
+    {
+      "id": "w-botella",
+      "es": "botella",
+      "ko": "병",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "fs": "la botella",
+        "fp": "las botellas"
+      }
+    },
+    {
+      "id": "w-sarten",
+      "es": "sartén",
+      "ko": "프라이팬",
+      "pos": "noun",
+      "theme": "cutlery",
+      "forms": {
+        "fs": "la sartén",
+        "fp": "las sartenes"
+      }
+    },
+    {
+      "id": "w-rojo",
+      "es": "rojo",
+      "ko": "빨간",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "rojo",
+        "fs": "roja",
+        "mp": "rojos",
+        "fp": "rojas"
+      }
+    },
+    {
+      "id": "w-azul",
+      "es": "azul",
+      "ko": "파란",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "azul",
+        "fs": "azul",
+        "mp": "azules",
+        "fp": "azules"
+      }
+    },
+    {
+      "id": "w-verde",
+      "es": "verde",
+      "ko": "초록의",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "verde",
+        "fs": "verde",
+        "mp": "verdes",
+        "fp": "verdes"
+      }
+    },
+    {
+      "id": "w-amarillo",
+      "es": "amarillo",
+      "ko": "노란",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "amarillo",
+        "fs": "amarilla",
+        "mp": "amarillos",
+        "fp": "amarillas"
+      }
+    },
+    {
+      "id": "w-negro",
+      "es": "negro",
+      "ko": "검은",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "negro",
+        "fs": "negra",
+        "mp": "negros",
+        "fp": "negras"
+      }
+    },
+    {
+      "id": "w-blanco",
+      "es": "blanco",
+      "ko": "하얀",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "blanco",
+        "fs": "blanca",
+        "mp": "blancos",
+        "fp": "blancas"
+      }
+    },
+    {
+      "id": "w-gris",
+      "es": "gris",
+      "ko": "회색의",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "gris",
+        "fs": "gris",
+        "mp": "grises",
+        "fp": "grises"
+      }
+    },
+    {
+      "id": "w-naranja",
+      "es": "naranja",
+      "ko": "주황색의",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "naranja",
+        "fs": "naranja",
+        "mp": "naranjas",
+        "fp": "naranjas"
+      }
+    },
+    {
+      "id": "w-rosa",
+      "es": "rosa",
+      "ko": "분홍색의",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "rosa",
+        "fs": "rosa",
+        "mp": "rosas",
+        "fp": "rosas"
+      }
+    },
+    {
+      "id": "w-marron",
+      "es": "marrón",
+      "ko": "갈색의",
+      "pos": "adj",
+      "theme": "colors",
+      "forms": {
+        "ms": "marrón",
+        "fs": "marrón",
+        "mp": "marrones",
+        "fp": "marrones"
+      }
+    },
+    {
+      "id": "w-hermano",
+      "es": "hermano",
+      "ko": "형제 / 자매",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "ms": "el hermano",
+        "fs": "la hermana",
+        "mp": "los hermanos",
+        "fp": "las hermanas"
+      }
+    },
+    {
+      "id": "w-hijo",
+      "es": "hijo",
+      "ko": "아들 / 딸",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "ms": "el hijo",
+        "fs": "la hija",
+        "mp": "los hijos",
+        "fp": "las hijas"
+      }
+    },
+    {
+      "id": "w-abuelo",
+      "es": "abuelo",
+      "ko": "할아버지 / 할머니",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "ms": "el abuelo",
+        "fs": "la abuela",
+        "mp": "los abuelos",
+        "fp": "las abuelas"
+      }
+    },
+    {
+      "id": "w-tio",
+      "es": "tío",
+      "ko": "삼촌 / 이모·고모",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "ms": "el tío",
+        "fs": "la tía",
+        "mp": "los tíos",
+        "fp": "las tías"
+      }
+    },
+    {
+      "id": "w-primo",
+      "es": "primo",
+      "ko": "사촌",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "ms": "el primo",
+        "fs": "la prima",
+        "mp": "los primos",
+        "fp": "las primas"
+      }
+    },
+    {
+      "id": "w-esposo",
+      "es": "esposo",
+      "ko": "남편 / 아내",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "ms": "el esposo",
+        "fs": "la esposa",
+        "mp": "los esposos",
+        "fp": "las esposas"
+      }
+    },
+    {
+      "id": "w-nieto",
+      "es": "nieto",
+      "ko": "손자 / 손녀",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "ms": "el nieto",
+        "fs": "la nieta",
+        "mp": "los nietos",
+        "fp": "las nietas"
+      }
+    },
+    {
+      "id": "w-padre",
+      "es": "padre",
+      "ko": "아버지 (복수: 부모님)",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "ms": "el padre",
+        "mp": "los padres"
+      }
+    },
+    {
+      "id": "w-madre",
+      "es": "madre",
+      "ko": "어머니",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "fs": "la madre",
+        "fp": "las madres"
+      }
+    },
+    {
+      "id": "w-familia",
+      "es": "familia",
+      "ko": "가족",
+      "pos": "noun",
+      "theme": "family",
+      "forms": {
+        "fs": "la familia",
+        "fp": "las familias"
+      }
+    },
+    {
+      "id": "w-uno",
+      "es": "uno",
+      "ko": "1, 하나",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-dos",
+      "es": "dos",
+      "ko": "2, 둘",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-tres",
+      "es": "tres",
+      "ko": "3, 셋",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-cuatro",
+      "es": "cuatro",
+      "ko": "4, 넷",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-cinco",
+      "es": "cinco",
+      "ko": "5, 다섯",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-seis",
+      "es": "seis",
+      "ko": "6, 여섯",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-siete",
+      "es": "siete",
+      "ko": "7, 일곱",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-ocho",
+      "es": "ocho",
+      "ko": "8, 여덟",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-nueve",
+      "es": "nueve",
+      "ko": "9, 아홉",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-diez",
+      "es": "diez",
+      "ko": "10, 열",
+      "pos": "other",
+      "theme": "numbers"
+    },
+    {
+      "id": "w-hablar",
+      "es": "hablar",
+      "ko": "말하다",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "hablo",
+        "tu": "hablas",
+        "el": "habla",
+        "nos": "hablamos",
+        "vos": "habláis",
+        "ellos": "hablan"
+      }
+    },
+    {
+      "id": "w-comer",
+      "es": "comer",
+      "ko": "먹다",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "como",
+        "tu": "comes",
+        "el": "come",
+        "nos": "comemos",
+        "vos": "coméis",
+        "ellos": "comen"
+      }
+    },
+    {
+      "id": "w-beber",
+      "es": "beber",
+      "ko": "마시다",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "bebo",
+        "tu": "bebes",
+        "el": "bebe",
+        "nos": "bebemos",
+        "vos": "bebéis",
+        "ellos": "beben"
+      }
+    },
+    {
+      "id": "w-vivir",
+      "es": "vivir",
+      "ko": "살다",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "vivo",
+        "tu": "vives",
+        "el": "vive",
+        "nos": "vivimos",
+        "vos": "vivís",
+        "ellos": "viven"
+      }
+    },
+    {
+      "id": "w-ser",
+      "es": "ser",
+      "ko": "~이다 (본질)",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "soy",
+        "tu": "eres",
+        "el": "es",
+        "nos": "somos",
+        "vos": "sois",
+        "ellos": "son"
+      }
+    },
+    {
+      "id": "w-estar",
+      "es": "estar",
+      "ko": "~이다, 있다 (상태·위치)",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "estoy",
+        "tu": "estás",
+        "el": "está",
+        "nos": "estamos",
+        "vos": "estáis",
+        "ellos": "están"
+      }
+    },
+    {
+      "id": "w-tener",
+      "es": "tener",
+      "ko": "가지다",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "tengo",
+        "tu": "tienes",
+        "el": "tiene",
+        "nos": "tenemos",
+        "vos": "tenéis",
+        "ellos": "tienen"
+      }
+    },
+    {
+      "id": "w-ir",
+      "es": "ir",
+      "ko": "가다",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "voy",
+        "tu": "vas",
+        "el": "va",
+        "nos": "vamos",
+        "vos": "vais",
+        "ellos": "van"
+      }
+    },
+    {
+      "id": "w-querer",
+      "es": "querer",
+      "ko": "원하다, 사랑하다",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "quiero",
+        "tu": "quieres",
+        "el": "quiere",
+        "nos": "queremos",
+        "vos": "queréis",
+        "ellos": "quieren"
+      }
+    },
+    {
+      "id": "w-hacer",
+      "es": "hacer",
+      "ko": "하다, 만들다",
+      "pos": "verb",
+      "theme": "verbs",
+      "conj": {
+        "yo": "hago",
+        "tu": "haces",
+        "el": "hace",
+        "nos": "hacemos",
+        "vos": "hacéis",
+        "ellos": "hacen"
+      }
+    }
+  ],
+  "sentences": [
+    {
+      "id": "s-me-pasas-el-tenedor",
+      "es": "¿Me pasas el tenedor?",
+      "ko": "포크 좀 건네줄래?",
+      "theme": "cutlery",
+      "keys": [
+        {
+          "es": "pasar",
+          "ko": "건네주다"
+        },
+        {
+          "es": "el tenedor",
+          "ko": "포크"
+        }
+      ]
+    },
+    {
+      "id": "s-necesito-un-cuchillo-y-una-cuchara",
+      "es": "Necesito un cuchillo y una cuchara.",
+      "ko": "칼과 숟가락이 필요해요.",
+      "theme": "cutlery",
+      "keys": [
+        {
+          "es": "necesitar",
+          "ko": "필요하다"
+        },
+        {
+          "es": "el cuchillo",
+          "ko": "칼"
+        },
+        {
+          "es": "la cuchara",
+          "ko": "숟가락"
+        }
+      ]
+    },
+    {
+      "id": "s-el-plato-esta-en-la-mesa",
+      "es": "El plato está en la mesa.",
+      "ko": "접시는 식탁 위에 있어요.",
+      "theme": "cutlery",
+      "keys": [
+        {
+          "es": "el plato",
+          "ko": "접시"
+        },
+        {
+          "es": "está",
+          "ko": "있다 (estar)"
+        },
+        {
+          "es": "en la mesa",
+          "ko": "식탁 위에"
+        }
+      ]
+    },
+    {
+      "id": "s-quiero-un-vaso-de-agua-por-favor",
+      "es": "Quiero un vaso de agua, por favor.",
+      "ko": "물 한 잔 주세요.",
+      "theme": "cutlery",
+      "keys": [
+        {
+          "es": "quiero",
+          "ko": "원하다 (querer)"
+        },
+        {
+          "es": "un vaso de agua",
+          "ko": "물 한 잔"
+        },
+        {
+          "es": "por favor",
+          "ko": "부탁해요"
+        }
+      ]
+    },
+    {
+      "id": "s-la-taza-de-cafe-esta-caliente",
+      "es": "La taza de café está caliente.",
+      "ko": "커피잔이 뜨거워요.",
+      "theme": "cutlery",
+      "keys": [
+        {
+          "es": "la taza de café",
+          "ko": "커피잔"
+        },
+        {
+          "es": "caliente",
+          "ko": "뜨거운"
+        }
+      ]
+    },
+    {
+      "id": "s-mi-coche-es-rojo",
+      "es": "Mi coche es rojo.",
+      "ko": "내 차는 빨간색이에요.",
+      "theme": "colors",
+      "keys": [
+        {
+          "es": "mi coche",
+          "ko": "내 차"
+        },
+        {
+          "es": "es",
+          "ko": "~이다 (ser)"
+        },
+        {
+          "es": "rojo",
+          "ko": "빨간"
+        }
+      ]
+    },
+    {
+      "id": "s-me-gusta-el-color-azul",
+      "es": "Me gusta el color azul.",
+      "ko": "나는 파란색을 좋아해요.",
+      "theme": "colors",
+      "keys": [
+        {
+          "es": "me gusta",
+          "ko": "나는 ~을 좋아해요"
+        },
+        {
+          "es": "el color",
+          "ko": "색"
+        },
+        {
+          "es": "azul",
+          "ko": "파란"
+        }
+      ]
+    },
+    {
+      "id": "s-la-casa-blanca-es-grande",
+      "es": "La casa blanca es grande.",
+      "ko": "하얀 집은 커요.",
+      "theme": "colors",
+      "keys": [
+        {
+          "es": "la casa",
+          "ko": "집"
+        },
+        {
+          "es": "blanca",
+          "ko": "하얀 (여성형)"
+        },
+        {
+          "es": "grande",
+          "ko": "큰"
+        }
+      ]
+    },
+    {
+      "id": "s-las-flores-son-amarillas",
+      "es": "Las flores son amarillas.",
+      "ko": "꽃들은 노란색이에요.",
+      "theme": "colors",
+      "keys": [
+        {
+          "es": "las flores",
+          "ko": "꽃들"
+        },
+        {
+          "es": "son",
+          "ko": "~이다 (ser)"
+        },
+        {
+          "es": "amarillas",
+          "ko": "노란 (여성 복수)"
+        }
+      ]
+    },
+    {
+      "id": "s-de-que-color-es-tu-bolso",
+      "es": "¿De qué color es tu bolso?",
+      "ko": "네 가방은 무슨 색이야?",
+      "theme": "colors",
+      "keys": [
+        {
+          "es": "de qué color",
+          "ko": "무슨 색"
+        },
+        {
+          "es": "tu bolso",
+          "ko": "네 가방"
+        }
+      ]
+    },
+    {
+      "id": "s-tengo-dos-hermanos",
+      "es": "Tengo dos hermanos.",
+      "ko": "나는 형제가 두 명 있어요.",
+      "theme": "family",
+      "keys": [
+        {
+          "es": "tengo",
+          "ko": "가지다 (tener)"
+        },
+        {
+          "es": "dos",
+          "ko": "둘"
+        },
+        {
+          "es": "hermanos",
+          "ko": "형제들"
+        }
+      ]
+    },
+    {
+      "id": "s-mi-madre-vive-en-seul",
+      "es": "Mi madre vive en Seúl.",
+      "ko": "우리 엄마는 서울에 살아요.",
+      "theme": "family",
+      "keys": [
+        {
+          "es": "mi madre",
+          "ko": "우리 엄마"
+        },
+        {
+          "es": "vive",
+          "ko": "살다 (vivir)"
+        }
+      ]
+    },
+    {
+      "id": "s-mis-abuelos-son-muy-simpaticos",
+      "es": "Mis abuelos son muy simpáticos.",
+      "ko": "우리 조부모님은 아주 다정하세요.",
+      "theme": "family",
+      "keys": [
+        {
+          "es": "mis abuelos",
+          "ko": "우리 조부모님"
+        },
+        {
+          "es": "muy",
+          "ko": "아주"
+        },
+        {
+          "es": "simpáticos",
+          "ko": "다정한, 친절한"
+        }
+      ]
+    },
+    {
+      "id": "s-como-se-llama-tu-hija",
+      "es": "¿Cómo se llama tu hija?",
+      "ko": "딸 이름이 뭐예요?",
+      "theme": "family",
+      "keys": [
+        {
+          "es": "¿cómo se llama…?",
+          "ko": "이름이 뭐예요?"
+        },
+        {
+          "es": "tu hija",
+          "ko": "네 딸"
+        }
+      ]
+    },
+    {
+      "id": "s-mi-tia-habla-ingles",
+      "es": "Mi tía habla inglés.",
+      "ko": "우리 이모는 영어를 해요.",
+      "theme": "family",
+      "keys": [
+        {
+          "es": "mi tía",
+          "ko": "우리 이모"
+        },
+        {
+          "es": "habla",
+          "ko": "말하다 (hablar)"
+        },
+        {
+          "es": "inglés",
+          "ko": "영어"
+        }
+      ]
+    },
+    {
+      "id": "s-tengo-tres-tazas",
+      "es": "Tengo tres tazas.",
+      "ko": "나는 머그가 세 개 있어요.",
+      "theme": "numbers",
+      "keys": [
+        {
+          "es": "tengo",
+          "ko": "가지다 (tener)"
+        },
+        {
+          "es": "tres",
+          "ko": "셋"
+        },
+        {
+          "es": "tazas",
+          "ko": "머그들"
+        }
+      ]
+    },
+    {
+      "id": "s-son-las-dos",
+      "es": "Son las dos.",
+      "ko": "두 시예요.",
+      "theme": "numbers",
+      "keys": [
+        {
+          "es": "son las…",
+          "ko": "~시예요"
+        },
+        {
+          "es": "dos",
+          "ko": "둘"
+        }
+      ]
+    },
+    {
+      "id": "s-mi-hijo-tiene-cinco-anos",
+      "es": "Mi hijo tiene cinco años.",
+      "ko": "내 아들은 다섯 살이에요.",
+      "theme": "numbers",
+      "keys": [
+        {
+          "es": "mi hijo",
+          "ko": "내 아들"
+        },
+        {
+          "es": "tiene … años",
+          "ko": "~살이다"
+        },
+        {
+          "es": "cinco",
+          "ko": "다섯"
+        }
+      ]
+    },
+    {
+      "id": "s-necesito-diez-platos",
+      "es": "Necesito diez platos.",
+      "ko": "접시 열 개가 필요해요.",
+      "theme": "numbers",
+      "keys": [
+        {
+          "es": "necesito",
+          "ko": "필요하다"
+        },
+        {
+          "es": "diez",
+          "ko": "열"
+        },
+        {
+          "es": "platos",
+          "ko": "접시들"
+        }
+      ]
+    },
+    {
+      "id": "s-uno-dos-tres-vamos",
+      "es": "Uno, dos, tres, ¡vamos!",
+      "ko": "하나, 둘, 셋, 가자!",
+      "theme": "numbers",
+      "keys": [
+        {
+          "es": "uno, dos, tres",
+          "ko": "하나, 둘, 셋"
+        },
+        {
+          "es": "¡vamos!",
+          "ko": "가자! (ir)"
+        }
+      ]
+    },
+    {
+      "id": "s-hablo-un-poco-de-espanol",
+      "es": "Hablo un poco de español.",
+      "ko": "스페인어를 조금 해요.",
+      "theme": "verbs",
+      "keys": [
+        {
+          "es": "hablo",
+          "ko": "말하다 (hablar)"
+        },
+        {
+          "es": "un poco de",
+          "ko": "조금"
+        },
+        {
+          "es": "español",
+          "ko": "스페인어"
+        }
+      ]
+    },
+    {
+      "id": "s-vivimos-en-corea",
+      "es": "Vivimos en Corea.",
+      "ko": "우리는 한국에 살아요.",
+      "theme": "verbs",
+      "keys": [
+        {
+          "es": "vivimos",
+          "ko": "살다 (vivir)"
+        },
+        {
+          "es": "en Corea",
+          "ko": "한국에"
+        }
+      ]
+    },
+    {
+      "id": "s-que-haces-hoy",
+      "es": "¿Qué haces hoy?",
+      "ko": "오늘 뭐 해?",
+      "theme": "verbs",
+      "keys": [
+        {
+          "es": "qué",
+          "ko": "무엇"
+        },
+        {
+          "es": "haces",
+          "ko": "하다 (hacer)"
+        },
+        {
+          "es": "hoy",
+          "ko": "오늘"
+        }
+      ]
+    },
+    {
+      "id": "s-voy-al-trabajo-en-metro",
+      "es": "Voy al trabajo en metro.",
+      "ko": "지하철로 출근해요.",
+      "theme": "verbs",
+      "keys": [
+        {
+          "es": "voy",
+          "ko": "가다 (ir)"
+        },
+        {
+          "es": "al trabajo",
+          "ko": "직장에"
+        },
+        {
+          "es": "en metro",
+          "ko": "지하철로"
+        }
+      ]
+    },
+    {
+      "id": "s-estoy-muy-contenta",
+      "es": "Estoy muy contenta.",
+      "ko": "나는 아주 기뻐요.",
+      "theme": "verbs",
+      "keys": [
+        {
+          "es": "estoy",
+          "ko": "~이다 (estar, 상태)"
+        },
+        {
+          "es": "contenta",
+          "ko": "기쁜 (여성형)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "스페인어 카드",
+  "short_name": "스페인어",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f1",
+  "theme_color": "#c2410c",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
