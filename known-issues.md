@@ -17,3 +17,11 @@
 ## 4. Pages 하위 경로
 - 증상: `base` 를 지우면 https://<id>.github.io/spanish-flashcards/ 에서 JS 와 단어 목록을 못 찾는다.
 - 규칙: `base: './'`, 단어 목록은 `./data/words.json` 상대 경로로 받는다.
+
+## 5. 단어 목록을 손으로 고치면 다음 생성 때 사라진다
+- 원인: `public/data/words.json` 은 `npm run words` 가 `data-src/` 에서 다시 만든다.
+- 규칙: 항상 `data-src/words.mjs`, `data-src/sentences.mjs` 를 고친다.
+
+## 6. 자동 변화형의 예외
+- 복수 자동 규칙이 틀리는 말: 강세가 붙는 복수(examen → exámenes), 강세가 남는 복수(país → países), s 로 끝나는 단음절(mes → meses, gris → grises).
+- 규칙: 이런 말은 복수를 직접 적는다. 새로 넣은 단어는 생성된 forms/conj 를 눈으로 한 번 본다.

@@ -14,14 +14,17 @@ Claire 의 스페인어 반복 학습 웹 앱. 폰에서 자투리 시간에 쓰
 
 Claire 가 채팅에 단어나 문장을 아무 형식으로 붙여넣으면:
 
-1. `public/data/words.json` 에 넣는다. 형식은 `src/core/words.js` 맨 위 주석.
-   - 명사: `forms` 에 관사 포함 (`el tenedor`, `los tenedores`). 남녀 짝이 있으면 네 칸 모두.
-   - 형용사: `forms` 네 칸 모두 (같아도 채운다. 화면이 같은 형태를 한 줄로 합친다).
-   - 동사: `conj` 에 현재 시제 6인칭 (yo, tu, el, nos, vos, ellos). 스페인 기준이라 vosotros 를 넣는다.
-   - 문장: `keys` 에 핵심 단어 풀이 2~3개.
-   - 주제(`theme`)를 붙이고, 새 주제면 `themes` 배열에 넣는다. 배열 순서가 배우는 순서다.
-   - id 는 `w-<단어>` / `s-<문장 앞부분>` (악센트 없이 소문자). 한 번 정한 id 는 바꾸지 않는다 (진도가 id 로 묶여 있다).
-2. `updated` 날짜를 바꾸고 `npm test` 통과.
+1. `data-src/words.mjs`(단어)와 `data-src/sentences.mjs`(문장)에 넣는다. `public/data/words.json` 은 직접 고치지 않는다.
+   - 명사 `N(주제, 뜻, 'el libro')`, 남녀 짝 `N2(주제, 뜻, 'el hijo', 'la hija')`: 복수는 자동, 불규칙만 직접.
+   - 형용사 `A(주제, 뜻, 'rojo')`: 성·수 자동. 불규칙(criticón, gris 등)은 `{ forms }`.
+   - 동사 `V(주제, 뜻, 'pedir', { stem: 'i' })`: 현재 시제 6인칭 자동. 어간 변화 `stem`, 1인칭 불규칙 `yo`, 완전 불규칙 `forms`, 재귀 `refl`.
+     스페인 기준이라 vosotros 를 넣는다.
+   - 변화 없는 말 `O(주제, 뜻, 'siempre')`.
+   - 문장 `[주제, 스페인어, 한국어]`: 핵심 단어는 단어 목록에서 자동으로 찾는다. 못 찾으면 넷째 칸에 직접.
+   - 주제는 `themes` 에서 고르고, 새 주제면 추가한다. 배열 순서가 배우는 순서다.
+   - 새 단어는 해당 주제 끝에 붙인다. id 가 겹치면 빌드가 멈추니 두 번째 것에 `{ id }` 를 준다.
+     한 번 정한 id 는 바꾸지 않는다 (진도가 id 로 묶여 있다).
+2. `npm run words` 로 words.json 을 만들고 `npm test` 통과. 결과를 생성된 형태로 몇 개 눈으로 확인한다.
 3. 커밋하고 main 에 push 하면 자동 배포된다. **반영할 때마다 배포한다** (2026-12-05 Claire 결정).
 4. Claire 에게 추가한 것을 표로 보여 준다 (스페인어, 뜻, 품사, 주제).
 
@@ -32,7 +35,7 @@ Claire 가 채팅에 단어나 문장을 아무 형식으로 붙여넣으면:
 - `src/core/`: DOM 을 모르는 순수 로직. `plan.js`(하루 묶음, 퀴즈), `srs.js`(간격 반복), `store.js`(기기 저장),
   `sync.js`(비공개 저장소 동기화), `words.js`(카드 표시), `day.js`(날짜, 새벽 4시 기준).
 - `src/ui/`: 화면만. `views.jsx`, `speak.js`(브라우저 TTS, es-ES).
-- `public/data/words.json`: 공개 단어 목록. 개인 정보 없음.
+- `data-src/`: 단어·문장 원본과 생성 도우미(`lib.mjs`). `npm run words` → `public/data/words.json` (공개, 개인 정보 없음).
 - `tests/`: `node --test`. 단어 목록 검사도 여기 있다.
 
 ## 저장과 기억
@@ -46,6 +49,7 @@ Claire 가 채팅에 단어나 문장을 아무 형식으로 붙여넣으면:
 - 개발 서버: `npm run dev` → http://localhost:5173/
 - 테스트: `npm test`
 - 빌드: `npm run build`
+- 단어 목록 생성: `npm run words`
 
 ## 배포
 

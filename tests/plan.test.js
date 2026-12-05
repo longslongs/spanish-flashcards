@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { ensureTodaySet, grade, quizQueue, startQuiz, todaySet, freshProgress, MAX_MERGED_DAYS } from '../src/core/plan.js'
+import { orderedWords, ensureTodaySet, grade, quizQueue, startQuiz, todaySet, freshProgress, MAX_MERGED_DAYS } from '../src/core/plan.js'
 import { gradeCard } from '../src/core/srs.js'
 
 const data = JSON.parse(readFileSync(new URL('../public/data/words.json', import.meta.url), 'utf8'))
@@ -13,14 +13,15 @@ function finishDay(p, key) {
   return p
 }
 
-test('첫날: 단어 10개는 한 주제로, 문장 5개는 그 주제에서', () => {
+test('첫날: 단어 10개는 첫 주제로, 문장 5개는 그 주제에서', () => {
   const p = ensureTodaySet(freshProgress(), data, at('2026-12-05'))
   const set = todaySet(p)
+  const first = data.themes[0].id
   assert.equal(set.words.length, 10)
   assert.equal(set.sentences.length, 5)
   const themes = new Set(set.words.map((id) => data.words.find((w) => w.id === id).theme))
-  assert.deepEqual([...themes], ['cutlery'])
-  for (const id of set.sentences) assert.equal(data.sentences.find((s) => s.id === id).theme, 'cutlery')
+  assert.deepEqual([...themes], [first])
+  for (const id of set.sentences) assert.equal(data.sentences.find((s) => s.id === id).theme, first)
 })
 
 test('같은 날 다시 열면 묶음이 그대로', () => {
@@ -33,12 +34,13 @@ test('새벽 4시 전은 전날로 본다', () => {
   assert.equal(todaySet(p).date, '2026-12-05')
 })
 
-test('다음 날은 다음 주제, 이미 배운 카드는 다시 안 나온다', () => {
+test('다음 날은 주제 순서대로 이어지고, 이미 배운 카드는 다시 안 나온다', () => {
   let p = finishDay(ensureTodaySet(freshProgress(), data, at('2026-12-05')), '2026-12-05')
   p = ensureTodaySet(p, data, at('2026-12-06'))
   const [a, b] = p.sets
   assert.equal(b.words.filter((id) => a.words.includes(id)).length, 0)
-  assert.equal(data.words.find((w) => w.id === b.words[0]).theme, 'colors')
+  const order = orderedWords(data).map((w) => w.id)
+  assert.deepEqual(b.words, order.slice(10, 20))
 })
 
 test('이틀 쉬면 사흘치를 한 묶음으로 합친다', () => {

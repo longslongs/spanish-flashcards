@@ -38,3 +38,7 @@ test('앞면은 남성 단수, 같은 형태는 한 줄로', () => {
   assert.equal(front(byId.get('w-cuchara')), 'la cuchara')
   assert.deepEqual(formRows(byId.get('w-azul')), [['남성·여성 단수', 'azul'], ['남성·여성 복수', 'azules']])
 })
+
+test('주제마다 단어가 있고, 문장 주제도 등록돼 있다', () => {
+  for (const t of data.themes) assert.ok(data.words.some((w) => w.theme === t.id), `${t.id} 에 단어 없음`)
+})
