@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test tests/",
+    "test": "node --test \"tests/*.test.js\"",
     "words": "node data-src/build.mjs",
     "vault": "node scripts/export-vault.mjs"
   },
