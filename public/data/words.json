@@ -1075,6 +1075,13 @@
    "theme": "demonstratives"
   },
   {
+   "id": "w-alli",
+   "es": "allí",
+   "ko": "저기, 거기 (멀리)",
+   "pos": "other",
+   "theme": "demonstratives"
+  },
+  {
    "id": "w-que",
    "es": "qué",
    "ko": "무엇, 무슨",
@@ -1313,6 +1320,13 @@
    "id": "w-estar-a-punto-de",
    "es": "estar a punto de",
    "ko": "막 ~하려는 참이다",
+   "pos": "other",
+   "theme": "time-words"
+  },
+  {
+   "id": "w-todavia",
+   "es": "todavía",
+   "ko": "아직",
    "pos": "other",
    "theme": "time-words"
   },
@@ -3208,6 +3222,39 @@
    }
   },
   {
+   "id": "w-pie",
+   "es": "pie",
+   "ko": "발",
+   "pos": "noun",
+   "theme": "body",
+   "forms": {
+    "ms": "el pie",
+    "mp": "los pies"
+   }
+  },
+  {
+   "id": "w-cuello",
+   "es": "cuello",
+   "ko": "목",
+   "pos": "noun",
+   "theme": "body",
+   "forms": {
+    "ms": "el cuello",
+    "mp": "los cuellos"
+   }
+  },
+  {
+   "id": "w-oido",
+   "es": "oído",
+   "ko": "귀 (속귀, 청각)",
+   "pos": "noun",
+   "theme": "body",
+   "forms": {
+    "ms": "el oído",
+    "mp": "los oídos"
+   }
+  },
+  {
    "id": "w-hospital",
    "es": "hospital",
    "ko": "병원",
@@ -3376,6 +3423,206 @@
     "vos": "doléis",
     "ellos": "duelen"
    }
+  },
+  {
+   "id": "w-problema",
+   "es": "problema",
+   "ko": "문제",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "ms": "el problema",
+    "mp": "los problemas"
+   }
+  },
+  {
+   "id": "w-resfriado",
+   "es": "resfriado",
+   "ko": "감기",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "ms": "el resfriado",
+    "mp": "los resfriados"
+   }
+  },
+  {
+   "id": "w-panuelo",
+   "es": "pañuelo",
+   "ko": "티슈, 손수건",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "ms": "el pañuelo",
+    "mp": "los pañuelos"
+   }
+  },
+  {
+   "id": "w-mascarilla",
+   "es": "mascarilla",
+   "ko": "마스크",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "fs": "la mascarilla",
+    "fp": "las mascarillas"
+   }
+  },
+  {
+   "id": "w-clinica",
+   "es": "clínica",
+   "ko": "의원, 클리닉",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "fs": "la clínica",
+    "fp": "las clínicas"
+   }
+  },
+  {
+   "id": "w-dentista",
+   "es": "dentista",
+   "ko": "치과 의사",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "ms": "el dentista",
+    "fs": "la dentista",
+    "mp": "los dentistas",
+    "fp": "las dentistas"
+   }
+  },
+  {
+   "id": "w-paciente",
+   "es": "paciente",
+   "ko": "환자",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "ms": "el paciente",
+    "fs": "la paciente",
+    "mp": "los pacientes",
+    "fp": "las pacientes"
+   }
+  },
+  {
+   "id": "w-doctor",
+   "es": "doctor",
+   "ko": "의사, 선생님 (호칭)",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "ms": "el doctor",
+    "fs": "la doctora",
+    "mp": "los doctores",
+    "fp": "las doctoras"
+   }
+  },
+  {
+   "id": "w-fiebre",
+   "es": "fiebre",
+   "ko": "열",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "fs": "la fiebre",
+    "fp": "las fiebres"
+   }
+  },
+  {
+   "id": "w-receta-medica",
+   "es": "receta",
+   "ko": "처방전",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "fs": "la receta",
+    "fp": "las recetas"
+   }
+  },
+  {
+   "id": "w-pastilla",
+   "es": "pastilla",
+   "ko": "알약",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "fs": "la pastilla",
+    "fp": "las pastillas"
+   }
+  },
+  {
+   "id": "w-vitamina",
+   "es": "vitamina",
+   "ko": "비타민",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "fs": "la vitamina",
+    "fp": "las vitaminas"
+   }
+  },
+  {
+   "id": "w-caja",
+   "es": "caja",
+   "ko": "상자",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "fs": "la caja",
+    "fp": "las cajas"
+   }
+  },
+  {
+   "id": "w-papel",
+   "es": "papel",
+   "ko": "종이",
+   "pos": "noun",
+   "theme": "hospital",
+   "forms": {
+    "ms": "el papel",
+    "mp": "los papeles"
+   }
+  },
+  {
+   "id": "w-abierto",
+   "es": "abierto",
+   "ko": "열린, 문을 연",
+   "pos": "adj",
+   "theme": "hospital",
+   "forms": {
+    "ms": "abierto",
+    "fs": "abierta",
+    "mp": "abiertos",
+    "fp": "abiertas"
+   }
+  },
+  {
+   "id": "w-alguno",
+   "es": "alguno",
+   "ko": "어떤, 몇몇의 (남성 단수 명사 앞에서는 algún)",
+   "pos": "adj",
+   "theme": "hospital",
+   "forms": {
+    "ms": "alguno",
+    "fs": "alguna",
+    "mp": "algunos",
+    "fp": "algunas"
+   }
+  },
+  {
+   "id": "w-algo",
+   "es": "algo",
+   "ko": "무언가, 뭔가",
+   "pos": "other",
+   "theme": "hospital"
+  },
+  {
+   "id": "w-alguien",
+   "es": "alguien",
+   "ko": "누군가",
+   "pos": "other",
+   "theme": "hospital"
   },
   {
    "id": "w-vestido",
@@ -4438,6 +4685,17 @@
    "forms": {
     "fs": "la actividad",
     "fp": "las actividades"
+   }
+  },
+  {
+   "id": "w-juguete",
+   "es": "juguete",
+   "ko": "장난감",
+   "pos": "noun",
+   "theme": "hobbies",
+   "forms": {
+    "ms": "el juguete",
+    "mp": "los juguetes"
    }
   },
   {
@@ -10774,6 +11032,234 @@
     {
      "es": "después",
      "ko": "나중에, 후에"
+    }
+   ]
+  },
+  {
+   "id": "s-tienes-algun-problema",
+   "es": "¿Tienes algún problema?",
+   "ko": "무슨 문제 있어?",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "tienes",
+     "ko": "가지다 (tener)"
+    },
+    {
+     "es": "problema",
+     "ko": "문제"
+    }
+   ]
+  },
+  {
+   "id": "s-tengo-un-resfriado",
+   "es": "Tengo un resfriado.",
+   "ko": "감기에 걸렸어요.",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "tengo",
+     "ko": "가지다 (tener)"
+    },
+    {
+     "es": "resfriado",
+     "ko": "감기"
+    }
+   ]
+  },
+  {
+   "id": "s-van-a-comprar-alguna-caja-de-panuelos",
+   "es": "¿Van a comprar alguna caja de pañuelos?",
+   "ko": "티슈 한 상자 살 거예요?",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "comprar",
+     "ko": "사다"
+    },
+    {
+     "es": "alguna",
+     "ko": "어떤, 몇몇의 (남성 단수 명사 앞에서는 algún)"
+    },
+    {
+     "es": "caja",
+     "ko": "상자"
+    },
+    {
+     "es": "pañuelos",
+     "ko": "티슈, 손수건"
+    }
+   ]
+  },
+  {
+   "id": "s-honestamente-solo-hay-algunas-clinicas",
+   "es": "Honestamente, solo hay algunas clínicas.",
+   "ko": "솔직히 의원이 몇 군데밖에 없어요.",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "honestamente",
+     "ko": "솔직히"
+    },
+    {
+     "es": "algunas",
+     "ko": "어떤, 몇몇의 (남성 단수 명사 앞에서는 algún)"
+    },
+    {
+     "es": "clínicas",
+     "ko": "의원, 클리닉"
+    }
+   ]
+  },
+  {
+   "id": "s-necesita-un-dentista",
+   "es": "Necesita un dentista.",
+   "ko": "치과 의사가 필요해요.",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "necesita",
+     "ko": "필요하다 (necesitar)"
+    },
+    {
+     "es": "dentista",
+     "ko": "치과 의사"
+    }
+   ]
+  },
+  {
+   "id": "s-que-tengo-doctor",
+   "es": "¿Qué tengo, doctor?",
+   "ko": "선생님, 제가 어디가 안 좋은 건가요?",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "qué",
+     "ko": "무엇, 무슨"
+    },
+    {
+     "es": "doctor",
+     "ko": "의사, 선생님 (호칭)"
+    }
+   ]
+  },
+  {
+   "id": "s-no-tengo-fiebre",
+   "es": "No tengo fiebre.",
+   "ko": "열이 없어요.",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "no",
+     "ko": "아니요"
+    },
+    {
+     "es": "tengo",
+     "ko": "가지다 (tener)"
+    },
+    {
+     "es": "fiebre",
+     "ko": "열"
+    }
+   ]
+  },
+  {
+   "id": "s-algunos-pacientes-tienen-tos",
+   "es": "Algunos pacientes tienen tos.",
+   "ko": "몇몇 환자들은 기침을 해요.",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "algunos",
+     "ko": "어떤, 몇몇의 (남성 단수 명사 앞에서는 algún)"
+    },
+    {
+     "es": "pacientes",
+     "ko": "환자"
+    },
+    {
+     "es": "tos",
+     "ko": "기침"
+    }
+   ]
+  },
+  {
+   "id": "s-hay-algunas-farmacias-por-alli",
+   "es": "Hay algunas farmacias por allí.",
+   "ko": "저쪽에 약국이 몇 군데 있어요.",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "algunas",
+     "ko": "어떤, 몇몇의 (남성 단수 명사 앞에서는 algún)"
+    },
+    {
+     "es": "farmacias",
+     "ko": "약국"
+    },
+    {
+     "es": "allí",
+     "ko": "저기, 거기 (멀리)"
+    }
+   ]
+  },
+  {
+   "id": "s-la-farmacia-esta-abierta",
+   "es": "La farmacia está abierta.",
+   "ko": "약국이 열려 있어요.",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "farmacia",
+     "ko": "약국"
+    },
+    {
+     "es": "abierta",
+     "ko": "열린, 문을 연"
+    }
+   ]
+  },
+  {
+   "id": "s-hay-alguna-farmacia-abierta-ahora",
+   "es": "¿Hay alguna farmacia abierta ahora?",
+   "ko": "지금 문 연 약국이 있어요?",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "alguna",
+     "ko": "어떤, 몇몇의 (남성 단수 명사 앞에서는 algún)"
+    },
+    {
+     "es": "farmacia",
+     "ko": "약국"
+    },
+    {
+     "es": "abierta",
+     "ko": "열린, 문을 연"
+    },
+    {
+     "es": "ahora",
+     "ko": "지금"
+    }
+   ]
+  },
+  {
+   "id": "s-hay-alguna-enfermera-por-alli",
+   "es": "¿Hay alguna enfermera por allí?",
+   "ko": "저쪽에 간호사가 있나요?",
+   "theme": "hospital",
+   "keys": [
+    {
+     "es": "alguna",
+     "ko": "어떤, 몇몇의 (남성 단수 명사 앞에서는 algún)"
+    },
+    {
+     "es": "enfermera",
+     "ko": "간호사"
+    },
+    {
+     "es": "allí",
+     "ko": "저기, 거기 (멀리)"
     }
    ]
   }
